@@ -1,6 +1,6 @@
 Welcome to the Wiki of Parallel Finite difference solver for 2-dimensional wave equation!
 
-[comment]: # (Latex equations are generated using https://www.codecogs.com/latex/eqneditor.php)
+[comment]: # (html links of Latex equations are generated using https://www.codecogs.com/latex/eqneditor.php)
 
 ## Wave Equation
 
