@@ -1,4 +1,5 @@
 Welcome to the Wiki of Parallel Finite difference solver for 2-dimensional wave equation!
 ## Wave Equation
 
+[comment]: # (the wave equation in pressure)
 <a href="https://www.codecogs.com/eqnedit.php?latex=p_{tt}=c^2(p_{xx}&space;&plus;&space;p_{yy})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p_{tt}=c^2(p_{xx}&space;&plus;&space;p_{yy})" title="p_{tt}=c^2(p_{xx} + p_{yy})" /></a>
