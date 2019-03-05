@@ -10,4 +10,4 @@ The wave equation for the two-dimensional acoustic wave is given as
 [comment]: # (the wave equation in pressure)
 <img src="https://latex.codecogs.com/gif.latex?\frac{1}{c^2}&space;\frac{\partial^2&space;p}{\partial&space;t^2}=\frac{\partial^2&space;p}{\partial&space;x^2}&plus;\frac{\partial^2&space;p}{\partial&space;y^2}" title="\frac{1}{c^2} \frac{\partial^2 p}{\partial t^2}=\frac{\partial^2 p}{\partial x^2}+\frac{\partial^2 p}{\partial y^2}" />
 
-where P is acoustic pressure, and c is the speed of sound.  
+where P is acoustic pressure, and c is the speed of sound.
