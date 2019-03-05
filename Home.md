@@ -1,6 +1,4 @@
 Welcome to the Wiki of Parallel Finite difference solver for 2-dimensional wave equation!
 ## Wave Equation
-![eqn1]
 
-
-[eqn1]:http://chart.apis.google.com/chart?cht=tx&chl=$\frac{1}{c^2}\frac{\partial^2 p}{\partial t^2} = \frac{\partial^2 p}{\partial x^2} \frac{\partial^2 p}{\partial y^2}$
+<a href="https://www.codecogs.com/eqnedit.php?latex=p_{tt}=c^2(p_{xx}&space;&plus;&space;p_{yy})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p_{tt}=c^2(p_{xx}&space;&plus;&space;p_{yy})" title="p_{tt}=c^2(p_{xx} + p_{yy})" /></a>
